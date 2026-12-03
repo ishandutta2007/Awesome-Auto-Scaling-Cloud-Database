@@ -138,20 +138,17 @@ A curated list of the best open-source auto-scaling cloud database software, dis
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global cloud database and DBaaS market is estimated at **$23.6 billion to $37.4 billion** in 2025 (growing at ~17%–20% CAGR). The sector exhibits a **dual market structure**: it is **highly concentrated** at the hyperscaler infrastructure layer (with the top 5 players—AWS, Microsoft, Snowflake, Google Cloud, and MongoDB—commanding over 82% of core DBaaS share), yet **moderately fragmented** at the specialized workload layer—making it a "best-of-breed ecosystem" rather than a pure winner-take-all market.
 
-* [MongoDB Atlas (Auto-Scale & Serverless)](https://mongodb.com) - Multi-cloud developer data platform featuring automatic storage and cluster tier auto-scaling, sharding, and Atlas Vector Search.
-
-* [CockroachDB Serverless & Dedicated](https://cockroachlabs.com) - Cloud-native distributed SQL database offering instant scale-to-zero, automatic request-unit elasticity, and multi-region survivability.
-
-* [Neon Serverless Postgres](https://neon.tech) - Fully managed serverless PostgreSQL featuring instant database branching, autoscaling compute, scale-to-zero, and `pgvector` support.
-
-* [PlanetScale](https://planetscale.com) - MySQL-compatible serverless database platform powered by Vitess offering non-blocking schema changes, horizontal sharding, and high throughput.
-
-* [Amazon DynamoDB (On-Demand)](https://amazon.com) - Fully managed, serverless NoSQL key-value and document database scaling automatically to millions of requests per second with single-digit millisecond latency.
-
-* [Amazon Aurora Serverless v2](https://amazon.com) - On-demand, auto-scaling configuration for Amazon Aurora (MySQL & PostgreSQL) that scales capacity instantaneously in fine-grained increments.
-
-* [Upstash](https://upstash.com) - Serverless data platform offering per-request-priced Redis/Valkey, Vector, and QStash databases engineered for edge and serverless runtimes.
-
-* [TiDB Serverless (PingCAP)](https://pingcap.com) - Fully managed, auto-scaling MySQL-compatible HTAP cloud database with instant branching, scale-to-zero, and built-in vector search.
+| Platform | Description | Starting Tier Pricing | Free Tier Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Amazon DynamoDB (On-Demand)](https://amazon.com) | Fully managed, serverless NoSQL key-value and document database scaling automatically to millions of requests per second with single-digit millisecond latency. | $0/month (Always Free); On-Demand bills per million Read/Write Request Units | **Always Free:** 25 GB storage + 25 RCU / 25 WCU (Provisioned mode only; On-Demand requests are billed from $0) | **$128.7B** annual revenue (AWS, 2025) |
+| [Amazon Aurora Serverless v2](https://amazon.com) | On-demand, auto-scaling configuration for Amazon Aurora (MySQL & PostgreSQL) that scales capacity instantaneously in fine-grained increments. | ~$0.12/ACU-hour (Standard, 0.5 ACU minimum) / ~$0.16/ACU-hour (I/O-Optimized) | **New Account Credits:** Up to $200 in AWS credits (6–12 months); eligible for up to 4 ACUs & 1 GiB storage while credits last (no permanent free tier) | **$128.7B** annual revenue (AWS, 2025) |
+| [MongoDB Atlas (Auto-Scale & Serverless)](https://mongodb.com) | Multi-cloud developer data platform featuring automatic storage and cluster tier auto-scaling, sharding, and Atlas Vector Search. | Flex Tier from $8–$30/month (5 GB storage); Dedicated M10+ from ~$57/month | **Always Free (M0):** 512 MB logical storage, shared RAM & shared vCPU | **$2.01B** annual revenue (FY2025) / ~$34.16B market cap |
+| [CockroachDB Serverless & Dedicated](https://cockroachlabs.com) | Cloud-native distributed SQL database offering instant scale-to-zero, automatic request-unit elasticity, and multi-region survivability. | $0/month (Basic); usage-based beyond free tier | **Always Free (Basic):** 50 million Request Units (RUs)/month, 10 GiB storage/month | **$5B** valuation (Series F) / ~$150M+ est. ARR |
+| [TiDB Serverless (PingCAP)](https://pingcap.com) | Fully managed, auto-scaling MySQL-compatible HTAP cloud database with instant branching, scale-to-zero, and built-in vector search. | $0/month (TiDB Cloud Starter); $0.10/M RUs, $0.20/GiB-mo row storage beyond free tier | **Always Free:** 50 million RUs/month, 5 GiB row storage, 5 GiB columnar storage per instance (up to 5 instances) | **$3B** valuation / ~$13M–$70M est. ARR |
+| [Neon Serverless Postgres](https://neon.tech) | Fully managed serverless PostgreSQL featuring instant database branching, autoscaling compute, scale-to-zero, and `pgvector` support. | Launch Plan from ~$0.106/CU-hour + $0.35/GB-month | **Always Free:** 100 CU-hours/project/month, 1 GB storage/project (up to 20 GB total), 5 GB egress, scales to 2 CU | **$1B** acquisition valuation (Databricks, 2025) / ~$22M–$46M est. ARR |
+| [PlanetScale](https://planetscale.com) | MySQL-compatible serverless database platform powered by Vitess offering non-blocking schema changes, horizontal sharding, and high throughput. | $5/month (`PS-5` single-node Postgres: 1/16 vCPU, 512 MB RAM); $39/month (MySQL/Vitess) | **No Free Tier or Trial:** Hobby tier deprecated; billing begins immediately upon provisioning | **$105M** raised ($80M Series A valuation) / ~$10M–$50M est. ARR |
+| [Upstash](https://upstash.com) | Serverless data platform offering per-request-priced Redis/Valkey, Vector, and QStash databases engineered for edge and serverless runtimes. | Pay-As-You-Go: $0.20/100K commands + $0.25/GB-month; Fixed plans from $10/month (250 MB) | **Always Free:** 500,000 commands/month, 250 MB storage, 10 GB bandwidth/month (1 database) | **$12M–$13M** raised (Series A) / >$1M ARR |
